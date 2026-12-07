@@ -11,9 +11,9 @@
   "devDependencies": {
     "typescript": "~5.9.3",
     "http-server": "^14.1.1",
-    "concurrently": "^10.0.7"
+    "concurrently": "^10.1.0"
   },
   "dependencies": {
-    "lucide": "^1.72.0"
+    "lucide": "^1.87.0"
   }
 } 
