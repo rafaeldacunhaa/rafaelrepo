@@ -14,6 +14,6 @@
     "concurrently": "^10.1.0"
   },
   "dependencies": {
-    "lucide": "^1.87.0"
+    "lucide": "^1.90.0"
   }
 } 
